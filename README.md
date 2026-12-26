@@ -1,8 +1,8 @@
-# High Noon on the High Pile
+# Draw the Line
 
-A single strand of yarn is all that stands between a robot vacuum and its worst nightmare. An original AI-assisted miniature western, staged at bristle height.
+One sock draws a line in the dust. Its opponent has an occupational hazard. An original AI-assisted miniature western on the living room rug.
 
-The indexed artwork in `art.png` is the starting point. The offline Python 3 renderer decodes the filtered scanlines, softens the window light and the foreground rug, adds reflections to the four eyes, and lights the taut yarn and its shadow. It uses a fixed seed for the grain and keeps the original palette in the 1024 × 1024 PNG. It runs with the standard library alone.
+The Python 3 program checks the dimensions, chunk checksums, palette and scanline size of the indexed illustration before writing the 1024 × 1024 PNG unchanged. It runs offline with the standard library alone.
 
 ```sh
 MAKEFUN_OUTPUT_DIR=out python3 -P -s main.py
