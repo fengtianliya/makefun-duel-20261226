@@ -2,7 +2,7 @@
 
 A single strand of yarn is all that stands between a robot vacuum and its worst nightmare. An original AI-assisted miniature western, staged at bristle height.
 
-The finished illustration is bundled as indexed artwork in `art.png`. The offline Python 3 program checks the chunks, decompresses the scanlines, and encodes a clean 1024 × 1024 PNG with the same palette. It does not call a model or use external packages.
+The indexed artwork in `art.png` is the starting point. The offline Python 3 renderer decodes the filtered scanlines, softens the window light and the foreground rug, adds reflections to the four eyes, and lights the taut yarn and its shadow. It uses a fixed seed for the grain and keeps the original palette in the 1024 × 1024 PNG. It runs with the standard library alone.
 
 ```sh
 MAKEFUN_OUTPUT_DIR=out python3 -P -s main.py
